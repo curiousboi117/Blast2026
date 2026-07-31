@@ -1,8 +1,8 @@
 import React from 'react';
 import { Building, Award, Sparkles, MapPin, CheckCircle2, GraduationCap, Star } from 'lucide-react';
 import { SYMPOSIUM_DETAILS } from '../data/mockData';
-import hodImg from "../assets/faculty/hod.jpg";
 import principalImg from "../assets/faculty/principal.jpg";
+import mugunthanImg from "../assets/faculty/mugunthan.jpg";
 
 export const AboutView: React.FC = () => {
   return (
@@ -63,11 +63,10 @@ export const AboutView: React.FC = () => {
           <div className="p-6 rounded-3xl glass-card border border-blue-500/20 text-center space-y-4 hover:border-blue-500 transition-all shadow-xl group">
             <div className="relative w-24 h-24 mx-auto">
               <img
-                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80"
-                alt="Dr. S. VIJAYAN"
-                referrerPolicy="no-referrer"
-                className="w-24 h-24 rounded-2xl object-cover mx-auto border-2 border-blue-500/40 shadow-lg group-hover:scale-105 transition-transform"
-              />
+                  src={principalImg}
+                  alt="Dr. S. VIJAYAN"
+                  className="w-24 h-24 rounded-2xl object-cover mx-auto border-2 border-blue-500/40 shadow-lg group-hover:scale-105 transition-transform"
+                />
               <div className="absolute -bottom-2 -right-2 bg-blue-600 text-white p-1.5 rounded-full shadow-lg">
                 <GraduationCap className="w-4 h-4" />
               </div>
@@ -88,9 +87,8 @@ export const AboutView: React.FC = () => {
           <div className="p-6 rounded-3xl glass-card border border-blue-500/20 text-center space-y-4 hover:border-blue-500 transition-all shadow-xl group">
             <div className="relative w-24 h-24 mx-auto">
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80"
+                src={mugunthanImg}
                 alt="Dr. S. R. Mugunthan"
-                referrerPolicy="no-referrer"
                 className="w-24 h-24 rounded-2xl object-cover mx-auto border-2 border-blue-500/40 shadow-lg group-hover:scale-105 transition-transform"
               />
               <div className="absolute -bottom-2 -right-2 bg-blue-600 text-white p-1.5 rounded-full shadow-lg">
