@@ -1,0 +1,6 @@
+{
+  "name": "BLAST 2026",
+  "description": "National Level Technical & Non-Technical Symposium by RVS Institute of Technology",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
