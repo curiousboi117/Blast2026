@@ -104,7 +104,7 @@ export const ContactView: React.FC = () => {
               <Bus className="w-4 h-4" /> Campus Bus Route & Connectivity
             </h4>
             <p className="text-xs text-slate-400 leading-relaxed">
-              Free college shuttle buses available from Dindigul Central Bus Stand & Railway Station every 15 minutes between 07:00 AM and 09:30 AM on 28th & 29th August.
+              Free college shuttle buses available from Sulur & Gandhipuram every 15 minutes between 07:00 AM and 09:30 AM on 28th & 29th August.
             </p>
           </div>
         </div>
