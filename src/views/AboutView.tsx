@@ -1,6 +1,8 @@
 import React from 'react';
 import { Building, Award, Sparkles, MapPin, CheckCircle2, GraduationCap, Star } from 'lucide-react';
 import { SYMPOSIUM_DETAILS } from '../data/mockData';
+import hodImg from "../assets/faculty/hod.jpg";
+import principalImg from "../assets/faculty/principal.jpg";
 
 export const AboutView: React.FC = () => {
   return (
