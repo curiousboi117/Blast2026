@@ -29,7 +29,7 @@ export const AboutView: React.FC = () => {
             RVS Institute of Technology (RVSIT) is a premier engineering institution known for state-of-the-art research laboratories, industry partnerships, and academic excellence in emerging technologies.
           </p>
           <div className="flex items-center gap-2 text-xs text-blue-400 font-semibold pt-2">
-            <MapPin className="w-4 h-4" /> Dindigul - Karur Road, Tamil Nadu, India
+            <MapPin className="w-4 h-4" /> RVS Institute of Technology Arupadai Veedu, Trichy Rd, Campus, Kannampalayam, Coimbatore, Tamil Nadu 641402
           </div>
         </div>
 
